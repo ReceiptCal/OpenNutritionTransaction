@@ -25,7 +25,7 @@
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-123f34?style=flat-square"></a>
   <img alt="Open standard: V1 foundation" src="https://img.shields.io/badge/open%20standard-V1%20foundation-2f8f67?style=flat-square">
   <img alt="Status: early, no production adopters yet" src="https://img.shields.io/badge/status-early-f0a63a?style=flat-square">
-  <a href="https://github.com/ReceiptCal/open-nutrition-transaction/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ReceiptCal/open-nutrition-transaction/ci.yml?branch=main&style=flat-square&color=123f34&label=CI"></a>
+  <a href="https://github.com/ReceiptCal/OpenNutritionTransaction/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ReceiptCal/OpenNutritionTransaction/ci.yml?branch=main&style=flat-square&color=123f34&label=CI"></a>
 </p>
 
 <p align="center">
@@ -112,7 +112,7 @@ food provider ─▶ OpenNutri event you authorize ─▶ the app you choose
 Requires Node.js 22 or newer.
 
 ```bash
-git clone https://github.com/ReceiptCal/open-nutrition-transaction && cd open-nutrition-transaction
+git clone https://github.com/ReceiptCal/OpenNutritionTransaction && cd open-nutrition-transaction
 npm install
 npm test        # builds the validator and runs the contract and site tests
 npm run demo    # starts the reference server on http://127.0.0.1:8787
